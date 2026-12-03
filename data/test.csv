@@ -1,0 +1,27 @@
+query_id,query,query_type,expected_ids
+TE001,A-203,cabin,F008
+TE002,B-101,cabin,F009
+TE003,A-101,cabin,F001
+TE004,A-104,cabin,F004
+TE005,b202,cabin_no_hyphen,F014
+TE006,c202,cabin_no_hyphen,F020
+TE007,a202,cabin_no_hyphen,F007
+TE008,c103,cabin_no_hyphen,F018
+TE009,Mathematics,department,F014;F015
+TE010,Information Technology,department,F004;F005
+TE011,Vikram,first_name,F003
+TE012,Pooja,first_name,F013
+TE013,Priya,first_name,F004
+TE014,Harish,first_name,F018
+TE015,Meera Iyer,full_name,F012
+TE016,Deepa Krishnan,full_name,F015
+TE017,Kavita Nair,full_name,F009
+TE018,Pooja Chauhan,full_name,F013
+TE019,Agarwal,surname,F019
+TE020,Malhotra,surname,F008
+TE021,Sharma,surname,F002
+TE022,Reddy,surname,F011
+TE023,Tiwrai,typo_surname,F014
+TE024,Naxr,typo_surname,F009
+TE025,Agawal,typo_surname,F019
+TE026,Malhtora,typo_surname,F008

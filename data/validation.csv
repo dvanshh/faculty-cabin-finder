@@ -1,0 +1,27 @@
+query_id,query,query_type,expected_ids
+VA001,A-102,cabin,F002
+VA002,B-104,cabin,F012
+VA003,A-103,cabin,F003
+VA004,C-102,cabin,F017
+VA005,a105,cabin_no_hyphen,F005
+VA006,b102,cabin_no_hyphen,F010
+VA007,c101,cabin_no_hyphen,F016
+VA008,a203,cabin_no_hyphen,F008
+VA009,Electronics,department,F006;F007;F008
+VA010,Physics,department,F016;F017
+VA011,Karan,first_name,F016
+VA012,Arjun,first_name,F011
+VA013,Manoj,first_name,F014
+VA014,Sanjay,first_name,F010
+VA015,Priya Verma,full_name,F004
+VA016,Harish Mishra,full_name,F018
+VA017,Karan Bhatia,full_name,F016
+VA018,Amit Joshi,full_name,F006
+VA019,Rao,surname,F017
+VA020,Gupta,surname,F005
+VA021,Mehta,surname,F007
+VA022,Ahmed,surname,F020
+VA023,Joxhi,typo_surname,F006
+VA024,Meta,typo_surname,F007
+VA025,Pael,typo_surname,F010
+VA026,Krisxnan,typo_surname,F015

@@ -1,0 +1,21 @@
+id,name,dept,role,cabin,email
+F001,Dr. Rajesh Kumar,Computer Science,Professor,A-101,rajesh.kumar@univ.edu
+F002,Dr. Anita Sharma,Computer Science,Associate Professor,A-102,anita.sharma@univ.edu
+F003,Mr. Vikram Singh,Computer Science,Assistant Professor,A-103,vikram.singh@univ.edu
+F004,Dr. Priya Verma,Information Technology,Professor,A-104,priya.verma@univ.edu
+F005,Ms. Neha Gupta,Information Technology,Assistant Professor,A-105,neha.gupta@univ.edu
+F006,Dr. Amit Joshi,Electronics,Professor,A-201,amit.joshi@univ.edu
+F007,Dr. Sunita Mehta,Electronics,Associate Professor,A-202,sunita.mehta@univ.edu
+F008,Mr. Rohit Malhotra,Electronics,Assistant Professor,A-203,rohit.malhotra@univ.edu
+F009,Dr. Kavita Nair,Mechanical,Professor,B-101,kavita.nair@univ.edu
+F010,Dr. Sanjay Patel,Mechanical,Associate Professor,B-102,sanjay.patel@univ.edu
+F011,Mr. Arjun Reddy,Mechanical,Assistant Professor,B-103,arjun.reddy@univ.edu
+F012,Dr. Meera Iyer,Civil,Professor,B-104,meera.iyer@univ.edu
+F013,Ms. Pooja Chauhan,Civil,Assistant Professor,B-201,pooja.chauhan@univ.edu
+F014,Dr. Manoj Tiwari,Mathematics,Professor,B-202,manoj.tiwari@univ.edu
+F015,Dr. Deepa Krishnan,Mathematics,Associate Professor,B-203,deepa.krishnan@univ.edu
+F016,Mr. Karan Bhatia,Physics,Assistant Professor,C-101,karan.bhatia@univ.edu
+F017,Dr. Shalini Rao,Physics,Professor,C-102,shalini.rao@univ.edu
+F018,Dr. Harish Mishra,Chemistry,Associate Professor,C-103,harish.mishra@univ.edu
+F019,Ms. Ritu Agarwal,Management,Assistant Professor,C-201,ritu.agarwal@univ.edu
+F020,Dr. Faizan Ahmed,Management,Professor,C-202,faizan.ahmed@univ.edu

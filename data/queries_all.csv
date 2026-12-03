@@ -1,0 +1,129 @@
+query_id,query,query_type,expected_ids
+QU001,C-202,cabin,F020
+QU002,A-201,cabin,F006
+QU003,B-203,cabin,F015
+QU004,A-105,cabin,F005
+QU005,B-102,cabin,F010
+QU006,B-202,cabin,F014
+QU007,C-101,cabin,F016
+QU008,C-201,cabin,F019
+QU009,A-202,cabin,F007
+QU010,B-201,cabin,F013
+QU011,C-103,cabin,F018
+QU012,B-103,cabin,F011
+QU013,b203,cabin_no_hyphen,F015
+QU014,b101,cabin_no_hyphen,F009
+QU015,a104,cabin_no_hyphen,F004
+QU016,b104,cabin_no_hyphen,F012
+QU017,b103,cabin_no_hyphen,F011
+QU018,c102,cabin_no_hyphen,F017
+QU019,a102,cabin_no_hyphen,F002
+QU020,b201,cabin_no_hyphen,F013
+QU021,a201,cabin_no_hyphen,F006
+QU022,c201,cabin_no_hyphen,F019
+QU023,a103,cabin_no_hyphen,F003
+QU024,a101,cabin_no_hyphen,F001
+QU025,Mechanical,department,F009;F010;F011
+QU026,Management,department,F019;F020
+QU027,Computer Science,department,F001;F002;F003
+QU028,Chemistry,department,F018
+QU029,Civil,department,F012;F013
+QU030,Sunita,first_name,F007
+QU031,Neha,first_name,F005
+QU032,Deepa,first_name,F015
+QU033,Rohit,first_name,F008
+QU034,Shalini,first_name,F017
+QU035,Kavita,first_name,F009
+QU036,Meera,first_name,F012
+QU037,Rajesh,first_name,F001
+QU038,Anita,first_name,F002
+QU039,Ritu,first_name,F019
+QU040,Faizan,first_name,F020
+QU041,Amit,first_name,F006
+QU042,Sunita Mehta,full_name,F007
+QU043,Rajesh Kumar,full_name,F001
+QU044,Shalini Rao,full_name,F017
+QU045,Ritu Agarwal,full_name,F019
+QU046,Manoj Tiwari,full_name,F014
+QU047,Rohit Malhotra,full_name,F008
+QU048,Sanjay Patel,full_name,F010
+QU049,Faizan Ahmed,full_name,F020
+QU050,Vikram Singh,full_name,F003
+QU051,Anita Sharma,full_name,F002
+QU052,Neha Gupta,full_name,F005
+QU053,Arjun Reddy,full_name,F011
+QU054,Singh,surname,F003
+QU055,Kumar,surname,F001
+QU056,Tiwari,surname,F014
+QU057,Chauhan,surname,F013
+QU058,Krishnan,surname,F015
+QU059,Bhatia,surname,F016
+QU060,Nair,surname,F009
+QU061,Mishra,surname,F018
+QU062,Iyer,surname,F012
+QU063,Joshi,surname,F006
+QU064,Patel,surname,F010
+QU065,Verma,surname,F004
+QU066,Reddy,typo_surname,F011
+QU067,Gutpa,typo_surname,F005
+QU068,Bhaia,typo_surname,F016
+QU069,Shamra,typo_surname,F002
+QU070,Iyxr,typo_surname,F012
+QU071,Chahan,typo_surname,F013
+QU072,Kuar,typo_surname,F001
+QU073,Ahemd,typo_surname,F020
+QU074,Misxra,typo_surname,F018
+QU075,Sixgh,typo_surname,F003
+QU076,Vema,typo_surname,F004
+QU077,A-102,cabin,F002
+QU078,B-104,cabin,F012
+QU079,A-103,cabin,F003
+QU080,C-102,cabin,F017
+QU081,a105,cabin_no_hyphen,F005
+QU082,b102,cabin_no_hyphen,F010
+QU083,c101,cabin_no_hyphen,F016
+QU084,a203,cabin_no_hyphen,F008
+QU085,Electronics,department,F006;F007;F008
+QU086,Physics,department,F016;F017
+QU087,Karan,first_name,F016
+QU088,Arjun,first_name,F011
+QU089,Manoj,first_name,F014
+QU090,Sanjay,first_name,F010
+QU091,Priya Verma,full_name,F004
+QU092,Harish Mishra,full_name,F018
+QU093,Karan Bhatia,full_name,F016
+QU094,Amit Joshi,full_name,F006
+QU095,Rao,surname,F017
+QU096,Gupta,surname,F005
+QU097,Mehta,surname,F007
+QU098,Ahmed,surname,F020
+QU099,Joxhi,typo_surname,F006
+QU100,Meta,typo_surname,F007
+QU101,Pael,typo_surname,F010
+QU102,Krisxnan,typo_surname,F015
+QU103,A-203,cabin,F008
+QU104,B-101,cabin,F009
+QU105,A-101,cabin,F001
+QU106,A-104,cabin,F004
+QU107,b202,cabin_no_hyphen,F014
+QU108,c202,cabin_no_hyphen,F020
+QU109,a202,cabin_no_hyphen,F007
+QU110,c103,cabin_no_hyphen,F018
+QU111,Mathematics,department,F014;F015
+QU112,Information Technology,department,F004;F005
+QU113,Vikram,first_name,F003
+QU114,Pooja,first_name,F013
+QU115,Priya,first_name,F004
+QU116,Harish,first_name,F018
+QU117,Meera Iyer,full_name,F012
+QU118,Deepa Krishnan,full_name,F015
+QU119,Kavita Nair,full_name,F009
+QU120,Pooja Chauhan,full_name,F013
+QU121,Agarwal,surname,F019
+QU122,Malhotra,surname,F008
+QU123,Sharma,surname,F002
+QU124,Reddy,surname,F011
+QU125,Tiwrai,typo_surname,F014
+QU126,Naxr,typo_surname,F009
+QU127,Agawal,typo_surname,F019
+QU128,Malhtora,typo_surname,F008

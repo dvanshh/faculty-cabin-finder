@@ -1,0 +1,77 @@
+query_id,query,query_type,expected_ids
+TR001,C-202,cabin,F020
+TR002,A-201,cabin,F006
+TR003,B-203,cabin,F015
+TR004,A-105,cabin,F005
+TR005,B-102,cabin,F010
+TR006,B-202,cabin,F014
+TR007,C-101,cabin,F016
+TR008,C-201,cabin,F019
+TR009,A-202,cabin,F007
+TR010,B-201,cabin,F013
+TR011,C-103,cabin,F018
+TR012,B-103,cabin,F011
+TR013,b203,cabin_no_hyphen,F015
+TR014,b101,cabin_no_hyphen,F009
+TR015,a104,cabin_no_hyphen,F004
+TR016,b104,cabin_no_hyphen,F012
+TR017,b103,cabin_no_hyphen,F011
+TR018,c102,cabin_no_hyphen,F017
+TR019,a102,cabin_no_hyphen,F002
+TR020,b201,cabin_no_hyphen,F013
+TR021,a201,cabin_no_hyphen,F006
+TR022,c201,cabin_no_hyphen,F019
+TR023,a103,cabin_no_hyphen,F003
+TR024,a101,cabin_no_hyphen,F001
+TR025,Mechanical,department,F009;F010;F011
+TR026,Management,department,F019;F020
+TR027,Computer Science,department,F001;F002;F003
+TR028,Chemistry,department,F018
+TR029,Civil,department,F012;F013
+TR030,Sunita,first_name,F007
+TR031,Neha,first_name,F005
+TR032,Deepa,first_name,F015
+TR033,Rohit,first_name,F008
+TR034,Shalini,first_name,F017
+TR035,Kavita,first_name,F009
+TR036,Meera,first_name,F012
+TR037,Rajesh,first_name,F001
+TR038,Anita,first_name,F002
+TR039,Ritu,first_name,F019
+TR040,Faizan,first_name,F020
+TR041,Amit,first_name,F006
+TR042,Sunita Mehta,full_name,F007
+TR043,Rajesh Kumar,full_name,F001
+TR044,Shalini Rao,full_name,F017
+TR045,Ritu Agarwal,full_name,F019
+TR046,Manoj Tiwari,full_name,F014
+TR047,Rohit Malhotra,full_name,F008
+TR048,Sanjay Patel,full_name,F010
+TR049,Faizan Ahmed,full_name,F020
+TR050,Vikram Singh,full_name,F003
+TR051,Anita Sharma,full_name,F002
+TR052,Neha Gupta,full_name,F005
+TR053,Arjun Reddy,full_name,F011
+TR054,Singh,surname,F003
+TR055,Kumar,surname,F001
+TR056,Tiwari,surname,F014
+TR057,Chauhan,surname,F013
+TR058,Krishnan,surname,F015
+TR059,Bhatia,surname,F016
+TR060,Nair,surname,F009
+TR061,Mishra,surname,F018
+TR062,Iyer,surname,F012
+TR063,Joshi,surname,F006
+TR064,Patel,surname,F010
+TR065,Verma,surname,F004
+TR066,Reddy,typo_surname,F011
+TR067,Gutpa,typo_surname,F005
+TR068,Bhaia,typo_surname,F016
+TR069,Shamra,typo_surname,F002
+TR070,Iyxr,typo_surname,F012
+TR071,Chahan,typo_surname,F013
+TR072,Kuar,typo_surname,F001
+TR073,Ahemd,typo_surname,F020
+TR074,Misxra,typo_surname,F018
+TR075,Sixgh,typo_surname,F003
+TR076,Vema,typo_surname,F004
